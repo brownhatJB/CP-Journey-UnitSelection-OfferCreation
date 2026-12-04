@@ -10,6 +10,7 @@
 		<members>cpJourneyStageContainer</members>
 		<members>cpJourneysList</members>
 		<members>cpJourneysPage</members>
+		<members>cpUnitSelection</members>
 		<name>LightningComponentBundle</name>
 	</types>
 	<version>68.0</version>

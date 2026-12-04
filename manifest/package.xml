@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
 	<types>
+		<members>CpCreateOfferController</members>
 		<members>GetMyEnquiries</members>
+		<members>UnitsTableController</members>
 		<name>ApexClass</name>
 	</types>
 	<types>
